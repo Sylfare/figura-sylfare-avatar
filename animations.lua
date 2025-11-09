@@ -1,0 +1,4 @@
+-- TODO
+-- bouche qui bouge quand écrit dans le chat / simple voice chat
+-- idle animation
+-- 
